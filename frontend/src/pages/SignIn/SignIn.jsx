@@ -5,7 +5,7 @@ import { useNavigate } from 'react-router-dom';
 import { API_ROUTES, APP_ROUTES } from '../../utils/constants';
 import { useUser } from '../../lib/customHooks';
 import { storeInLocalStorage } from '../../lib/common';
-import { ReactComponent as Logo } from '../../images/Logo.svg';
+import Logo from '../../images/Logo.svg?react';
 import styles from './SignIn.module.css';
 
 function SignIn({ setUser }) {
